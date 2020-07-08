@@ -1,31 +1,31 @@
-# Xpand and Contour documentation - Version 5
-
-May, 2002
-Revised: February, 2003   
+> May, 2002
+> Revised: February, 2003   
 Revised: May, 2003  
 Revised: March, 2007   
-Revised: August, 2007                                   John Coulthard 
-                                               www.perspectiveedge.com
-                                                   or www.galiander.ca
-
-Copyright (C) 2007 by John Coulthard 
-           
-This source code is free software; you can redistribute it and/or modify
+Revised: August, 2007                                   
+>
+> John Coulthard 
+> www.perspectiveedge.com
+> or www.galiander.ca
+>
+> Copyright (C) 2007 by John Coulthard 
+>
+> This source code is free software; you can redistribute it and/or modify
 it under the terms of the GNU Lesser General Public License as published
 by the Free Software Foundation; either version 2.1 of the License, or
 (at your option) any later version. This license is included in the file
 lesser.txt . For more information see http://www.gnu.org. 
-
-The files in this .zip file contain the C++ source code for the grid
+>
+> The files in this .zip file contain the C++ source code for the grid
 generator (called xpand) and contouring routine (called contour) in the
 QuikGrid program. Also included is a small demo program that
 demonstrates the use of the functions by generating a small grid and
 contouring a contour line. 
-
-I have compiled this code using Borland C++ version 5.0 and under UNIX
-(Linux). 
-
-The documentation that follows gives a description of the different
+>
+> I have compiled this code using Borland C++ version 5.0 and under UNIX
+(Linux).
+> 
+> The documentation that follows gives a description of the different
 modules. 
 
 ***
